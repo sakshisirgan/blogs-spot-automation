@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T09:44:51 IST" name="AutomationPracticeSuite" finished-at="2025-09-04T09:45:04 IST" duration-ms="13030">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T09:44:51 IST" name="FormTest" finished-at="2025-09-04T09:45:04 IST" duration-ms="13030">
+      <class name="com.automation.blogspot.tests.FormTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.blogspot.tests.FormTest@33ecda92]" started-at="2025-09-04T09:44:51 IST" name="setUp" finished-at="2025-09-04T09:45:01 IST" duration-ms="9913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fillCompleteForm()[pri:0, instance:com.automation.blogspot.tests.FormTest@33ecda92]" started-at="2025-09-04T09:45:01 IST" name="fillCompleteForm" finished-at="2025-09-04T09:45:03 IST" duration-ms="2268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillCompleteForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.blogspot.tests.FormTest@33ecda92]" started-at="2025-09-04T09:45:04 IST" name="tearDown" finished-at="2025-09-04T09:45:04 IST" duration-ms="763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.blogspot.tests.FormTest -->
+    </test> <!-- FormTest -->
+  </suite> <!-- AutomationPracticeSuite -->
+</testng-results>
